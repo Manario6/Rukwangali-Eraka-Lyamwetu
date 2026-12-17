@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSK Terminology Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!DOCTYPE html>
+<html lang="kwn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSK Elirongo lyokuhova Rukwangali</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="rukwangali.css">
+</head>
+
+<body>
+
+<header>
+    <h1>ELIRONGO</h1>
+    <p>Elirongo lyokuhova Rukwangali</p>
+</header>
+
+<main id="learningArea">
+
+    <button class="btn" onclick="window.location.href='rukwangali.html'">
+        Tengura
+    </button>
+
+    <h2>Elirongo lyokuhova Rukwangali</h2>
+
+   
+</main>
+
+</body>
+</html>
+
+
+<script>
+function saveTerms() {
+    const subject = document.getElementById("subject").value;
+    const grade = document.getElementById("grade").value;
+    const topic = document.getElementById("topic").value;
+
+    localStorage.setItem("rukwangaliSubject", subject);
+    localStorage.setItem("rukwangaliGrade", grade);
+    localStorage.setItem("rukwangaliTopic", topic);
+
+    updatePreview();
+
+    document.getElementById("message").textContent =
+        "Changes saved successfully!";
+}
+
+function updatePreview() {
+    document.getElementById("previewSubject").textContent =
+        document.getElementById("subject").value;
+
+    document.getElementById("previewGrade").textContent =
+        document.getElementById("grade").value;
+
+    document.getElementById("previewTopic").textContent =
+        document.getElementById("topic").value;
+}
+
+updatePreview();
+</script>
+
+</body>
+</html>

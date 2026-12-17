@@ -1,0 +1,1810 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grade 8 Mathematics | DSK Learning Centre</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .grade8-container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .grade8-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .topic-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+            text-align: center;
+        }
+
+        .topic-card h3 {
+            color: #174a78;
+        }
+
+        .topic-card button,
+        .back-button {
+            background: #174a78;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .topic-card button:hover,
+        .back-button:hover {
+            background: #2675ad;
+        }
+
+        .lesson-panel {
+            display: none;
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+        }
+
+        .lesson-panel h2 {
+            color: #174a78;
+        }
+
+        .lesson-panel li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>DSK Learning Centre</h1>
+    <p>Grade 8 Mathematics</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="mathematics.html">Mathematics</a>
+</nav>
+
+<main class="grade8-container">
+
+    <div class="grade8-intro">
+        <h2>Welcome to Grade 8 Mathematics</h2>
+        <p>
+            Explore the eight learning areas.
+            Select a topic to begin learning.
+        </p>
+    </div>
+
+    <div id="topicGrid" class="topic-grid">
+
+        <div class="topic-card">
+            <h3>1. Numbers</h3>
+            <p>Number operations, fractions, decimals and indices.</p>
+            <button onclick="openTopic('numbers')">Open Lesson</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>2. Algebra</h3>
+            <p>Expressions, substitution and equations.</p>
+            <button onclick="openTopic('algebra')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>3. Money and Finance</h3>
+            <p>Budgets, profit, loss, discounts and interest.</p>
+            <button onclick="openTopic('finance')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>4. Measures</h3>
+            <p>Length, mass, capacity, time and conversions.</p>
+            <button onclick="openTopic('measures')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>5. Mensuration</h3>
+            <p>Perimeter, area and volume.</p>
+            <button onclick="openTopic('mensuration')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>6. Geometry</h3>
+            <p>Angles, lines, triangles and quadrilaterals.</p>
+            <button onclick="openTopic('geometry')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>7. Graphs and Functions</h3>
+            <p>Coordinates, tables and graphs.</p>
+            <button onclick="openTopic('graphs')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>8. Statistics and Probability</h3>
+            <p>Data, averages, charts and probability.</p>
+            <button onclick="openTopic('statistics')">Explore Topic</button>
+        </div>
+
+    </div>
+
+    <!-- LESSON PANELS -->
+
+ <div id="calculatorSkills" class="lesson-panel">
+
+<h2>Topic 1: Numbers</h2>
+<h3>Lesson 1: Calculator Skills</h3>
+
+<h3>Learning objectives</h3>
+<p>By the end of this lesson, learners should be able to:</p>
+<ul>
+    <li>Identify the main keys on a calculator.</li>
+    <li>Perform addition, subtraction, multiplication and division.</li>
+    <li>Use brackets when calculating expressions.</li>
+    <li>Follow the correct order of operations.</li>
+</ul>
+
+<h3>1. Getting to know your calculator</h3>
+<p>A calculator is a mathematical tool used to perform calculations quickly and accurately.</p>
+
+<ul>
+    <li><strong>+</strong> Addition</li>
+    <li><strong>−</strong> Subtraction</li>
+    <li><strong>×</strong> Multiplication</li>
+    <li><strong>÷</strong> Division</li>
+    <li><strong>=</strong> Displays the answer</li>
+    <li><strong>AC</strong> Clears the calculation</li>
+</ul>
+
+<h3>2. Worked examples</h3>
+
+<p><strong>Example 1: Addition</strong></p>
+<p>Calculate: 245 + 378</p>
+<p>Press: 245 + 378 =</p>
+<p><strong>Answer: 623</strong></p>
+
+<p><strong>Example 2: Multiplication</strong></p>
+<p>Calculate: 36 × 14</p>
+<p>Press: 36 × 14 =</p>
+<p><strong>Answer: 504</strong></p>
+
+<p><strong>Example 3: Division</strong></p>
+<p>Calculate: 864 ÷ 12</p>
+<p>Press: 864 ÷ 12 =</p>
+<p><strong>Answer: 72</strong></p>
+
+<h3>3. Order of operations</h3>
+<p>When a calculation contains different operations, follow this order:</p>
+<ol>
+    <li>Brackets</li>
+    <li>Powers and roots</li>
+    <li>Multiplication and division, from left to right</li>
+    <li>Addition and subtraction, from left to right</li>
+</ol>
+
+<p><strong>Worked example:</strong></p>
+<p>Calculate: 8 + 4 × 3</p>
+<p>First multiply: 4 × 3 = 12</p>
+<p>Then add: 8 + 12 = 20</p>
+<p><strong>Answer: 20</strong></p>
+
+<h3>4. Practice exercises</h3>
+<p>Use your calculator to find the answers.</p>
+
+<ol>
+    <li>456 + 789</li>
+    <li>950 − 475</li>
+    <li>28 × 16</li>
+    <li>936 ÷ 12</li>
+    <li>15 + 6 × 4</li>
+    <li>(15 + 6) × 4</li>
+</ol>
+
+<h3>5. Check your answers</h3>
+<details>
+    <summary>Click here to see the answers</summary>
+    <ol>
+        <li>1 245</li>
+        <li>475</li>
+        <li>448</li>
+        <li>78</li>
+        <li>39</li>
+        <li>84</li>
+    </ol>
+</details>
+
+<p><strong>Remember:</strong> Always check that you have entered the numbers and operations correctly before accepting your calculator's answer.</p>
+>
+<hr>
+<h3>6. Test your understanding</h3>
+<p>Choose the correct answer for each question, then click Submit Quiz.</p>
+
+<form id="calculatorQuiz">
+
+    <p><strong>1. What is 125 + 275?</strong></p>
+    <label><input type="radio" name="q1" value="a"> 300</label><br>
+    <label><input type="radio" name="q1" value="b"> 400</label><br>
+    <label><input type="radio" name="q1" value="c"> 500</label>
+
+    <p><strong>2. What is 24 × 5?</strong></p>
+    <label><input type="radio" name="q2" value="a"> 100</label><br>
+    <label><input type="radio" name="q2" value="b"> 110</label><br>
+    <label><input type="radio" name="q2" value="c"> 120</label>
+
+    <p><strong>3. Calculate 144 ÷ 12.</strong></p>
+    <label><input type="radio" name="q3" value="a"> 12</label><br>
+    <label><input type="radio" name="q3" value="b"> 14</label><br>
+    <label><input type="radio" name="q3" value="c"> 16</label>
+
+    <p><strong>4. Calculate 10 + 5 × 2.</strong></p>
+    <label><input type="radio" name="q4" value="a"> 30</label><br>
+    <label><input type="radio" name="q4" value="b"> 20</label><br>
+    <label><input type="radio" name="q4" value="c"> 25</label>
+
+    <p><strong>5. Calculate (10 + 5) × 2.</strong></p>
+    <label><input type="radio" name="q5" value="a"> 20</label><br>
+    <label><input type="radio" name="q5" value="b"> 30</label><br>
+    <label><input type="radio" name="q5" value="c"> 25</label>
+
+    <br>
+    <button type="submit">Submit Quiz</button>
+    <button type="reset" onclick="document.getElementById('quizResult').innerHTML=''">Try Again</button>
+</form>
+
+<div id="quizResult" style="margin-top:15px; font-weight:bold;"></div>
+
+<script>
+    
+document.getElementById("calculatorQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const questions = [
+
+            {
+            name: "q1",
+            answer: "b",
+            explanation: "125 + 275 = 400. Add the two numbers together."
+        },
+        {
+            name: "q2",
+            answer: "c",
+            explanation: "24 × 5 = 120. Multiplication means repeated addition."
+        },
+        {
+            name: "q3",
+            answer: "a",
+            explanation: "144 ÷ 12 = 12. Twelve groups of 12 make 144."
+        },
+        {
+            name: "q4",
+            answer: "b",
+            explanation: "5 × 2 = 10 first. Then 10 + 10 = 20. Multiplication comes before addition."
+        },
+        {
+            name: "q5",
+            answer: "b",
+            explanation: "First calculate inside the brackets: 10 + 5 = 15. Then 15 × 2 = 30."
+        }
+    ];
+
+    let score = 0;
+    let feedback = "";
+
+    questions.forEach(function(question, index) {
+        const selected = document.querySelector(
+            'input[name="' + question.name + '"]:checked'
+        );
+
+        feedback += "<p><strong>Question " + (index + 1) + ":</strong> ";
+
+        if (selected && selected.value === question.answer) {
+    score++;
+    feedback += "<span style='color:green'>Correct!</span><br>";
+} else if (!selected) {
+    feedback += "<span style='color:orange'>Not answered.</span><br>";
+    feedback += "Please try this question.<br>";
+} else {
+    feedback += "<span style='color:red'>Incorrect!</span><br>";
+    feedback += "Please review the explanation below.<br>";
+}
+
+        feedback += question.explanation + "</p><hr>";
+    });
+
+    feedback = "<h3>Your score: " + score + " / 5</h3>" + feedback;
+
+    if (score === 5) {
+        feedback += "<h3 style='color:green'>Excellent work! Keep it up!</h3>";
+    } else {
+        feedback += "<p>Review the explanations and try again. Learning improves with practice!</p>";
+    }
+
+    document.getElementById("quizResult").innerHTML = feedback;
+});
+
+</script>
+</div>
+
+<div class="subject-card">
+    <h3>Lesson 1: Calculator Skills</h3>
+    <p>Using a calculator correctly and following the order of operations.</p>
+    <button type="button" onclick="openTopic('calculatorSkills')">
+        Open Lesson
+    </button>
+</div>
+
+
+
+<div class="subject-card">
+    <h3>Lesson 2: Whole Numbers</h3>
+    <p>Understanding, reading, writing and working with whole numbers.</p>
+    <button type="button" onclick="openTopic('wholeNumbers')">
+        Open Lesson
+    </button>
+</div>
+
+
+<div class="subject-card">
+    <h3>Lesson 3: Directed Numbers</h3>
+    <p>Working with positive and negative numbers.</p>
+    <button onclick="openTopic('directedNumbers')">Open Lesson</button>
+</div>
+<div class="subject-card">
+    <h3>Lesson 4: Powers and Roots</h3>
+    <p>Understanding powers, squares, cubes and roots.</p>
+</div>
+
+<div class="subject-card">
+    <h3>Lesson 5: Common and Decimal Fractions</h3>
+    <p>Understanding and calculating with fractions and decimals.</p>
+</div>
+
+<div class="subject-card">
+    <h3>Lesson 6: Percentage</h3>
+    <p>Calculating and applying percentages in everyday situations.</p>
+</div>
+
+<div class="subject-card">
+    <h3>Lesson 7: Comparing, Ordering and Estimation</h3>
+    <p>Comparing numbers, arranging them and estimating answers.</p>
+</div>
+
+<div class="subject-card">
+    <h3>Lesson 8: Ratio and Proportion</h3>
+    <p>Understanding ratios and solving proportion problems.</p>
+</div>
+    </div>
+
+<div id="algebra" class="lesson-panel">
+        <h2>Algebra</h2>
+        <p>Explore the use of letters and symbols in mathematics.</p>
+        <ul>
+            <li>Algebraic expressions.</li>
+            <li>Substitution.</li>
+            <li>Simplifying expressions.</li>
+            <li>Solving equations.</li>
+        </ul>
+    </div>
+
+    <div id="finance" class="lesson-panel">
+        <h2>Money and Finance</h2>
+        <ul>
+            <li>Personal and household budgets.</li>
+            <li>Profit and loss.</li>
+            <li>Discounts.</li>
+            <li>Simple interest.</li>
+        </ul>
+    </div>
+
+    <div id="measures" class="lesson-panel">
+        <h2>Measures</h2>
+        <ul>
+            <li>Units of length.</li>
+            <li>Mass and capacity.</li>
+            <li>Time and duration.</li>
+            <li>Converting units of measurement.</li>
+        </ul>
+    </div>
+
+    <div id="mensuration" class="lesson-panel">
+        <h2>Mensuration</h2>
+        <ul>
+            <li>Perimeter of shapes.</li>
+            <li>Area of plane shapes.</li>
+            <li>Surface area.</li>
+            <li>Volume of solids.</li>
+        </ul>
+    </div>
+
+    <div id="geometry" class="lesson-panel">
+        <h2>Geometry</h2>
+        <ul>
+            <li>Lines and angles.</li>
+            <li>Properties of triangles.</li>
+            <li>Quadrilaterals.</li>
+            <li>Geometrical relationships.</li>
+        </ul>
+    </div>
+
+    <div id="graphs" class="lesson-panel">
+        <h2>Graphs and Functions</h2>
+        <ul>
+            <li>Coordinates.</li>
+            <li>Tables of values.</li>
+            <li>Drawing graphs.</li>
+            <li>Understanding relationships and functions.</li>
+        </ul>
+    </div>
+
+    <div id="statistics" class="lesson-panel">
+        <h2>Statistics and Probability</h2>
+        <ul>
+            <li>Collecting and organising data.</li>
+            <li>Mean, median and mode.</li>
+            <li>Tables and charts.</li>
+            <li>Basic probability.</li>
+        </ul>
+    </div>
+
+    <div id="wholeNumbers" class="lesson-panel">
+    <h2>Lesson 2: Whole Numbers</h2>
+
+        <h3>Learning Objectives</h3>
+
+<p>By the end of this lesson, learners should be able to:</p>
+
+<ul>
+    <li>Identify factors, multiples, common factors and common multiples.</li>
+    <li>Determine whether numbers from 1 to 100 are prime or composite.</li>
+    <li>Find prime factors and express numbers in index notation.</li>
+    <li>Determine the LCM and HCF of up to three whole numbers.</li>
+    <li>Apply the four basic operations and order of operations.</li>
+    <li>Use known calculations to determine related calculations.</li>
+    <li>Perform equivalent calculations involving decimal numbers.</li>
+    <li>Multiply and divide decimals using whole-number facts.</li>
+</ul>
+    
+    <h3>1. Factors and Multiples</h3>
+
+<p>A <strong>factor</strong> of a whole number divides it exactly, with no remainder. For example, 4 is a factor of 20 because 20 ÷ 4 = 5.</p>
+
+<p>A <strong>multiple</strong> of a number is the result of multiplying that number by a whole number. The positive multiples of 6 are 6, 12, 18, 24, 30, and so on.</p>
+
+<h4>Finding factors</h4>
+<p>Look for pairs of whole numbers that multiply to make the number. For 24:</p>
+<ul>
+    <li>1 × 24 = 24</li>
+    <li>2 × 12 = 24</li>
+    <li>3 × 8 = 24</li>
+    <li>4 × 6 = 24</li>
+</ul>
+<p>Therefore, the factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24.</p>
+
+<h4>Common factors</h4>
+<p><strong>Common factors</strong> divide each of two or more numbers exactly.</p>
+<p><strong>Worked example:</strong> Find the common factors of 18 and 30.</p>
+<p>Factors of 18: 1, 2, 3, 6, 9, 18.</p>
+<p>Factors of 30: 1, 2, 3, 5, 6, 10, 15, 30.</p>
+<p>The common factors are <strong>1, 2, 3 and 6</strong>.</p>
+
+<h4>Common multiples</h4>
+<p><strong>Common multiples</strong> are multiples shared by two or more numbers.</p>
+<p><strong>Worked example:</strong> Find the first three positive common multiples of 3 and 5.</p>
+<p>Multiples of 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 36, 39, 42, 45, ...</p>
+<p>Multiples of 5: 5, 10, 15, 20, 25, 30, 35, 40, 45, ...</p>
+<p>The first three positive common multiples are <strong>15, 30 and 45</strong>.</p>
+<h4>Multiples of numbers from 1 to 10</h4>
+
+<p>To find multiples, multiply a number by 1, 2, 3, 4, 5 and so on.</p>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>Number</th>
+        <th>First five positive multiples</th>
+    </tr>
+    <tr><td>1</td><td>1, 2, 3, 4, 5</td></tr>
+    <tr><td>2</td><td>2, 4, 6, 8, 10</td></tr>
+    <tr><td>3</td><td>3, 6, 9, 12, 15</td></tr>
+    <tr><td>4</td><td>4, 8, 12, 16, 20</td></tr>
+    <tr><td>5</td><td>5, 10, 15, 20, 25</td></tr>
+    <tr><td>6</td><td>6, 12, 18, 24, 30</td></tr>
+    <tr><td>7</td><td>7, 14, 21, 28, 35</td></tr>
+    <tr><td>8</td><td>8, 16, 24, 32, 40</td></tr>
+    <tr><td>9</td><td>9, 18, 27, 36, 45</td></tr>
+    <tr><td>10</td><td>10, 20, 30, 40, 50</td></tr>
+</table>
+
+<p><strong>Remember:</strong> A number has infinitely many positive multiples.</p>
+<h4>Practice exercises</h4>
+<p>Answer the following questions in your exercise book. Show your working where necessary.</p>
+
+<ol>
+    <li>List all the factors of 16.</li>
+    <li>List all the factors of 27.</li>
+    <li>Write the first six positive multiples of 7.</li>
+    <li>Find all the common factors of 12 and 20.</li>
+    <li>Write the first three positive common multiples of 4 and 10.</li>
+    <li>Is 8 a factor of 48? Explain your answer.</li>
+</ol>
+<h4>Quiz 1: Factors and Multiples</h4>
+
+<form id="factorsQuiz">
+    <p><strong>1. List all the factors of 18.</strong></p>
+    <input type="text" name="fq1">
+
+    <p><strong>2. Write the first five positive multiples of 6.</strong></p>
+    <input type="text" name="fq2">
+
+    <p><strong>3. Find the common factors of 12 and 18.</strong></p>
+    <input type="text" name="fq3">
+
+    <p><strong>4. Find the first three positive common multiples of 3 and 4.</strong></p>
+    <input type="text" name="fq4">
+
+    <p><strong>5. Is 7 a factor of 56? Show your calculation.</strong></p>
+    <textarea name="fq5"></textarea>
+
+    <br><br>
+    <button type="submit">Submit Quiz</button>
+</form>
+
+<div id="factorsResult" style="margin-top:15px;"></div>
+<script>
+document.getElementById("factorsQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const form = this;
+
+    function numbers(value) {
+        return (value.match(/\d+/g) || []).map(Number);
+    }
+
+    function same(a, b) {
+        return a.length === b.length && a.every((n, i) => n === b[i]);
+    }
+
+    const expected = [
+        [1, 2, 3, 6, 9, 18],
+        [6, 12, 18, 24, 30],
+        [1, 2, 3, 6],
+        [12, 24, 36]
+    ];
+
+    let score = 0;
+    let feedback = "";
+
+    for (let i = 0; i < 4; i++) {
+        const answer = numbers(form.elements["fq" + (i + 1)].value);
+
+        feedback += "<p><strong>Question " + (i + 1) + ":</strong> ";
+
+        if (same(answer, expected[i])) {
+            score++;
+            feedback += "Correct!";
+        } else {
+            feedback += "Incorrect. Please review your answer.";
+        }
+
+        feedback += "</p>";
+    }
+
+    const q5 = form.elements["fq5"].value.trim();
+    const correctQ5 = q5 === "56" || /7\s*[x×*]\s*8\s*=\s*56/i.test(q5);
+
+    feedback += "<p><strong>Question 5:</strong> ";
+
+    if (correctQ5) {
+        score++;
+        feedback += "Correct!";
+    } else {
+        feedback += "Incorrect. The calculation is 7 × 8 = 56.";
+    }
+
+    document.getElementById("factorsResult").innerHTML =
+        "<h4>Your score: " + score + " / 5</h4>" + feedback;
+});
+</script>
+<script>
+document.getElementById("factorsQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const expected = [
+        [1, 2, 3, 6, 9, 18],
+        [6, 12, 18, 24, 30],
+        [1, 2, 3, 6],
+        [12, 24, 36]
+    ];
+
+    function getNumbers(value) {
+        return value.match(/\d+/g)?.map(Number) || [];
+    }
+
+    function sameNumbers(a, b) {
+        return a.length === b.length &&
+            a.every((number, index) => number === b[index]);
+    }
+
+    let score = 0;
+    let feedback = "";
+
+    for (let i = 1; i <= 5; i++) {
+        const field = this.elements["fq" + i];
+        const response = field.value.trim();
+
+        let correct = false;
+
+        if (i <= 4) {
+            correct = sameNumbers(
+                getNumbers(response),
+                expected[i - 1]
+            );
+        } else {
+            correct = /7\s*(?:x|\*)\s*8\s*=\s*56/i.test(response);
+        }
+
+        feedback += "<p><strong>Question " + i + ":</strong> ";
+
+        if (correct) {
+            score++;
+            feedback += "<span style='color:green'>Correct!</span>";
+        } else if (response === "") {
+            feedback += "Not answered.";
+        } else {
+            feedback += "<span style='color:red'>Incorrect. Review your answer.</span>";
+        }
+
+        feedback += "</p>";
+    }
+
+    document.getElementById("factorsResult").innerHTML =
+        "<h4>Your score: " + score + " / 5</h4>" + feedback;
+});
+</script>
+<script>
+document.getElementById("factorsQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    function clean(value) {
+        return value.toLowerCase().replace(/[^a-z0-9]/g, "");
+    }
+
+    const acceptedAnswers = [
+        ["1236918"],
+        ["612182430"],
+        ["1236"],
+        ["122436"],
+        ["7x856", "7*856", "56"]
+    ];
+
+    let score = 0;
+    let feedback = "";
+
+    for (let i = 1; i <= 5; i++) {
+        const field = document.querySelector(
+            '#factorsQuiz [name="fq' + i + '"]'
+        );
+
+        const response = clean(field.value);
+
+        feedback += "<p><strong>Question " + i + ":</strong> ";
+
+        if (response === "") {
+            feedback += "Not answered.";
+        } else if (acceptedAnswers[i - 1].includes(response)) {
+            score++;
+            feedback += "<span style='color:green'>Correct!</span>";
+        } else {
+            feedback += "<span style='color:red'>Incorrect. Review your answer.</span>";
+        }
+
+        feedback += "</p>";
+    }
+
+       document.getElementById("quizResult").innerHTML = feedback;
+});
+
+</script>
+
+
+<h3>2. Prime and Composite Numbers</h3>
+
+<p>A <strong>prime number</strong> is a whole number greater than 1 that has exactly two factors: 1 and itself.</p>
+
+<p>Examples: 2, 3, 5, 7, 11, 13, 17 and 19.</p>
+
+<p>A <strong>composite number</strong> is a whole number greater than 1 that has more than two factors.</p>
+
+<p>Examples: 4, 6, 8, 9, 10, 12 and 15.</p>
+
+<p><strong>Important:</strong> The number 1 is neither prime nor composite because it has only one factor.</p>
+
+<h4>Worked examples</h4>
+
+<p><strong>Example 1:</strong> Is 13 prime or composite?</p>
+<p>Factors of 13: 1 and 13.</p>
+<p>It has exactly two factors. Therefore, 13 is prime.</p>
+
+<p><strong>Example 2:</strong> Is 15 prime or composite?</p>
+<p>Factors of 15: 1, 3, 5 and 15.</p>
+<p>It has more than two factors. Therefore, 15 is composite.</p>
+
+<h4>Prime numbers from 1 to 100</h4>
+
+<p>The following are all the prime numbers between 1 and 100:</p>
+
+<p><strong>2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.</strong></p>
+
+<p>All other whole numbers from 2 to 100 are composite.</p>
+
+<h4>Quick practice</h4>
+
+<ol>
+    <li>Explain what makes a number prime.</li>
+    <li>Explain what makes a number composite.</li>
+    <li>State whether each number is prime or composite: 17, 21, 29, 35, 41 and 49.</li>
+    <li>Explain why 1 is neither prime nor composite.</li>
+</ol>
+
+<h4>Quiz 2: Prime and Composite Numbers</h4>
+
+<form id="primeQuiz">
+    <p><strong>1. Is 1 a prime number or a composite number?</strong></p>
+    <input type="text" name="pq1">
+
+    <p><strong>2. List all the prime numbers between 10 and 20.</strong></p>
+    <input type="text" name="pq2">
+
+    <p><strong>3. Explain why 21 is a composite number.</strong></p>
+    <textarea name="pq3"></textarea>
+
+    <p><strong>4. Is 37 prime or composite? Give a reason.</strong></p>
+    <textarea name="pq4"></textarea>
+
+    <p><strong>5. List all the factors of 15 and state whether it is prime or composite.</strong></p>
+    <textarea name="pq5"></textarea>
+
+    <br><br>
+    <button type="submit">Submit Quiz</button>
+</form>
+
+<div id="primeResult" style="margin-top:15px;"></div>
+<script>
+document.getElementById("primeQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const form = this;
+    let score = 0;
+    let feedback = "";
+
+    function getNumbers(value) {
+        return (value.match(/\d+/g) || []).map(Number).sort((a, b) => a - b);
+    }
+
+    // Question 1
+    const q1 = form.elements["pq1"].value.toLowerCase();
+    const correct1 = q1.includes("neither") &&
+                     q1.includes("prime") &&
+                     q1.includes("composite");
+
+    // Question 2
+    const q2 = getNumbers(form.elements["pq2"].value);
+    const correct2 = JSON.stringify(q2) === JSON.stringify([11, 13, 17, 19]);
+
+    // Question 3
+    const q3 = form.elements["pq3"].value.toLowerCase();
+    const correct3 = q3.includes("21") &&
+                     q3.includes("3") &&
+                     q3.includes("7") &&
+                     (q3.includes("divis") || q3.includes("factor") ||
+                      q3.includes("3 x 7") || q3.includes("3×7") ||
+                      q3.includes("3*7"));
+
+    // Question 4
+    const q4 = form.elements["pq4"].value.toLowerCase();
+    const correct4 = q4.includes("37") &&
+                     q4.includes("prime") &&
+                     (q4.includes("factor") || q4.includes("only") ||
+                      q4.includes("divis"));
+
+    // Question 5
+    const q5 = form.elements["pq5"].value.toLowerCase();
+    const factors = getNumbers(q5);
+    const correct5 = JSON.stringify(factors) === JSON.stringify([1, 3, 5, 15]) &&
+                     q5.includes("composite");
+
+    const answers = [correct1, correct2, correct3, correct4, correct5];
+
+    const explanations = [
+        "1 is neither prime nor composite.",
+        "The prime numbers are 11, 13, 17 and 19.",
+        "21 is composite because 21 = 3 × 7.",
+        "37 is prime because its only factors are 1 and 37.",
+        "The factors of 15 are 1, 3, 5 and 15. It is composite."
+    ];
+
+    answers.forEach((correct, i) => {
+        feedback += "<p><strong>Question " + (i + 1) + ":</strong> ";
+
+        if (correct) {
+            score++;
+            feedback += "Correct!";
+        } else {
+            feedback += "Not quite. " + explanations[i];
+        }
+
+        feedback += "</p>";
+    });
+
+    document.getElementById("primeResult").innerHTML =
+        "<h4>Your score: " + score + " / 5</h4>" + feedback;
+});
+</script>
+<h3>3. Prime Factorisation</h3>
+
+<p><strong>Prime factorisation</strong> means expressing a composite number as a product of prime numbers only.</p>
+
+<h4>Worked example 1: Factor tree</h4>
+
+<p>Express 36 as a product of prime factors.</p>
+
+<p>36 = 6 × 6</p>
+<p>6 = 2 × 3</p>
+<p>6 = 2 × 3</p>
+
+<p>Therefore:</p>
+
+<p>36 = 2 × 3 × 2 × 3</p>
+
+<p>Rearranging the prime factors:</p>
+
+<p><strong>36 = 2 × 2 × 3 × 3</strong></p>
+
+<h4>Index notation</h4>
+
+<p>When a prime factor occurs more than once, we can use index notation.</p>
+
+<p>2 × 2 = 2²</p>
+<p>3 × 3 = 3²</p>
+
+<p>Therefore:</p>
+
+<p><strong>36 = 2² × 3²</strong></p>
+
+<h4>Worked example 2</h4>
+
+<p>Express 60 as a product of prime factors in index notation.</p>
+
+<p>60 = 2 × 30</p>
+<p>= 2 × 2 × 15</p>
+<p>= 2 × 2 × 3 × 5</p>
+
+<p><strong>60 = 2² × 3 × 5</strong></p>
+
+<h4>Practice exercises</h4>
+
+<ol>
+    <li>Express 18 as a product of prime factors.</li>
+    <li>Express 24 as a product of prime factors in index notation.</li>
+    <li>Express 48 as a product of prime factors in index notation.</li>
+    <li>Express 90 as a product of prime factors in index notation.</li>
+</ol>
+<h4>Practice exercises</h4>
+
+<p>Answer the following questions in your exercise book. Show all your working.</p>
+
+<ol>
+    <li>Express 12 as a product of prime factors.</li>
+    <li>Express 30 as a product of prime factors.</li>
+    <li>Express 48 as a product of prime factors using index notation.</li>
+    <li>Express 72 as a product of prime factors using index notation.</li>
+    <li>Draw a factor tree for 60 and write its prime factorisation.</li>
+</ol>
+<h4>Quiz 3: Prime Factorisation</h4>
+
+<form id="primeFactorQuiz">
+
+    <p><strong>1. Express 12 as a product of prime factors.</strong></p>
+    <input type="text" name="pfq1">
+
+    <p><strong>2. Express 30 as a product of prime factors.</strong></p>
+    <input type="text" name="pfq2">
+
+    <p><strong>3. Express 48 as a product of prime factors using index notation.</strong></p>
+    <input type="text" name="pfq3">
+
+    <p><strong>4. Express 72 as a product of prime factors using index notation.</strong></p>
+    <input type="text" name="pfq4">
+
+    <p><strong>5. Express 60 as a product of prime factors.</strong></p>
+    <input type="text" name="pfq5">
+
+    <br><br>
+    <button type="submit">Submit Quiz</button>
+</form>
+
+<div id="primeFactorResult" style="margin-top:15px;"></div>
+<script>
+document.getElementById("primeFactorQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const form = this;
+    let score = 0;
+    let feedback = "";
+
+    function normalise(value) {
+        return value.toLowerCase()
+            .replace(/\s+/g, "")
+            .replace(/[×*]/g, "x")
+            .replace(/\^/g, "");
+    }
+
+    const answers = [
+        ["2x2x3", "2x2x3"],
+        ["2x3x5"],
+        ["2^4x3", "2⁴x3", "2x2x2x2x3"],
+        ["2^3x3^2", "2³x3²", "2x2x2x3x3"],
+        ["2^2x3x5", "2²x3x5", "2x2x3x5"]
+    ];
+
+    const explanations = [
+        "12 = 2 × 2 × 3.",
+        "30 = 2 × 3 × 5.",
+        "48 = 2⁴ × 3.",
+        "72 = 2³ × 3².",
+        "60 = 2² × 3 × 5."
+    ];
+
+    for (let i = 0; i < 5; i++) {
+        const answer = normalise(form.elements["pfq" + (i + 1)].value);
+        const correct = answers[i].some(item => answer === normalise(item));
+
+        feedback += "<p><strong>Question " + (i + 1) + ":</strong> ";
+
+        if (correct) {
+            score++;
+            feedback += "Correct!";
+        } else {
+            feedback += "Not quite. " + explanations[i];
+        }
+
+        feedback += "</p>";
+    }
+
+    document.getElementById("primeFactorResult").innerHTML =
+        "<h4>Your score: " + score + " / 5</h4>" + feedback;
+});
+</script>
+<h3>4. Lowest Common Multiple (LCM) and Highest Common Factor (HCF)</h3>
+
+<h4>Lowest Common Multiple (LCM)</h4>
+
+<p>The <strong>LCM</strong> of two or more numbers is the smallest positive number that is a multiple of all the given numbers.</p>
+
+<p><strong>Worked example 1:</strong> Find the LCM of 6 and 8.</p>
+
+<p>Multiples of 6: 6, 12, 18, 24, 30, 36, ...</p>
+<p>Multiples of 8: 8, 16, 24, 32, 40, ...</p>
+
+<p>The smallest common multiple is 24.</p>
+
+<p><strong>Therefore, LCM = 24.</strong></p>
+
+<h4>Highest Common Factor (HCF)</h4>
+
+<p>The <strong>HCF</strong> of two or more numbers is the greatest number that divides all the given numbers exactly.</p>
+
+<p><strong>Worked example 2:</strong> Find the HCF of 18 and 30.</p>
+
+<p>Factors of 18: 1, 2, 3, 6, 9, 18.</p>
+<p>Factors of 30: 1, 2, 3, 5, 6, 10, 15, 30.</p>
+
+<p>The greatest common factor is 6.</p>
+
+<p><strong>Therefore, HCF = 6.</strong></p>
+
+<h4>Finding LCM and HCF of three numbers</h4>
+
+<p><strong>Worked example 3:</strong> Find the LCM and HCF of 4, 6 and 8.</p>
+
+<p>Multiples of 4: 4, 8, 12, 16, 20, 24, ...</p>
+<p>Multiples of 6: 6, 12, 18, 24, 30, ...</p>
+<p>Multiples of 8: 8, 16, 24, 32, ...</p>
+
+<p>The smallest common multiple is 24.</p>
+<p><strong>LCM = 24.</strong></p>
+
+<p>Factors of 4: 1, 2, 4.</p>
+<p>Factors of 6: 1, 2, 3, 6.</p>
+<p>Factors of 8: 1, 2, 4, 8.</p>
+
+<p>The greatest common factor is 2.</p>
+<p><strong>HCF = 2.</strong></p>
+
+<h4>Practice exercises</h4>
+
+<ol>
+    <li>Find the LCM of 5 and 10.</li>
+    <li>Find the LCM of 6 and 9.</li>
+    <li>Find the HCF of 20 and 28.</li>
+    <li>Find the HCF of 24 and 36.</li>
+    <li>Find the LCM of 3, 4 and 6.</li>
+    <li>Find the HCF of 12, 18 and 24.</li>
+</ol>
+<h3>5. Order of Operations</h3>
+
+<p>When a calculation contains more than one mathematical operation, we must follow the correct order of operations.</p>
+
+<p>Use the following order:</p>
+
+<ol>
+    <li><strong>Brackets</strong> – calculate inside brackets first.</li>
+    <li><strong>Of</strong> – calculate powers or fractions of quantities as required.</li>
+    <li><strong>Division and Multiplication</strong> – work from left to right.</li>
+    <li><strong>Addition and Subtraction</strong> – work from left to right.</li>
+</ol>
+
+<h4>Worked example 1</h4>
+
+<p>Calculate: 18 + 6 × 4</p>
+
+<p>Multiplication comes before addition.</p>
+
+<p>= 18 + 24</p>
+<p><strong>= 42</strong></p>
+
+<h4>Worked example 2</h4>
+
+<p>Calculate: (18 + 6) × 4</p>
+
+<p>First calculate inside the brackets.</p>
+
+<p>= 24 × 4</p>
+<p><strong>= 96</strong></p>
+
+<h4>Worked example 3</h4>
+
+<p>Calculate: 48 ÷ 6 × 2</p>
+
+<p>Division and multiplication have equal priority. Work from left to right.</p>
+
+<p>= 8 × 2</p>
+<p><strong>= 16</strong></p>
+
+<h4>Worked example 4</h4>
+
+<p>Calculate: 30 − 12 ÷ 3 + 4</p>
+
+<p>First perform division.</p>
+
+<p>= 30 − 4 + 4</p>
+
+<p>Now work from left to right.</p>
+
+<p>= 26 + 4</p>
+<p><strong>= 30</strong></p>
+
+<h4>Practice exercises</h4>
+
+<ol>
+    <li>Calculate: 12 + 5 × 3.</li>
+    <li>Calculate: (12 + 5) × 3.</li>
+    <li>Calculate: 36 ÷ 6 × 4.</li>
+    <li>Calculate: 50 − 24 ÷ 6.</li>
+    <li>Calculate: 8 + 24 ÷ 4 × 2.</li>
+    <li>Calculate: (30 − 10) ÷ 5 + 6.</li>
+</ol>
+<h3>6. Related Calculations</h3>
+
+<p>We can use a calculation that we already know to work out a related calculation more easily.</p>
+
+<h4>Worked example 1</h4>
+
+<p>Given that:</p>
+
+<p><strong>30 × 25 = 750</strong></p>
+
+<p>Calculate 31 × 25.</p>
+
+<p>31 × 25 = (30 × 25) + (1 × 25)</p>
+
+<p>= 750 + 25</p>
+
+<p><strong>= 775</strong></p>
+
+<h4>Worked example 2</h4>
+
+<p>Given that:</p>
+
+<p><strong>30 × 25 = 750</strong></p>
+
+<p>Calculate 32 × 25.</p>
+
+<p>32 × 25 = (30 × 25) + (2 × 25)</p>
+
+<p>= 750 + 50</p>
+
+<p><strong>= 800</strong></p>
+
+<h4>Worked example 3</h4>
+
+<p>Given that:</p>
+
+<p><strong>45 × 12 = 540</strong></p>
+
+<p>Calculate 46 × 12.</p>
+
+<p>46 × 12 = (45 × 12) + (1 × 12)</p>
+
+<p>= 540 + 12</p>
+
+<p><strong>= 552</strong></p>
+
+<h4>Practice exercises</h4>
+
+<ol>
+    <li>Given that 20 × 15 = 300, calculate 21 × 15.</li>
+    <li>Given that 40 × 12 = 480, calculate 42 × 12.</li>
+    <li>Given that 25 × 16 = 400, calculate 26 × 16.</li>
+    <li>Given that 50 × 18 = 900, calculate 49 × 18.</li>
+</ol>
+<h3>7. Equivalent Calculations with Decimals</h3>
+
+<p>Equivalent calculations allow us to change a calculation into an easier form without changing its answer.</p>
+
+<p>When multiplying or dividing by 10, 100 or 1 000, the position of the decimal point changes.</p>
+
+<h4>Worked example 1</h4>
+
+<p>Calculate: 4.37 × 0.3</p>
+
+<p>Step 1: Rewrite 0.3 as 3 ÷ 10.</p>
+
+<p>4.37 × 0.3 = (4.37 × 3) ÷ 10</p>
+
+<p>Step 2: Multiply first.</p>
+
+<p>= 13.11 ÷ 10</p>
+
+<p>Step 3: Divide by 10.</p>
+
+<p><strong>= 1.311</strong></p>
+
+<h4>Worked example 2</h4>
+
+<p>Calculate: 2.45 × 0.4</p>
+
+<p>2.45 × 0.4 = (2.45 × 4) ÷ 10</p>
+
+<p>= 9.8 ÷ 10</p>
+
+<p><strong>= 0.98</strong></p>
+
+<h4>Worked example 3</h4>
+
+<p>Calculate: 6.24 × 0.5</p>
+
+<p>6.24 × 0.5 = (6.24 × 5) ÷ 10</p>
+
+<p>= 31.2 ÷ 10</p>
+
+<p><strong>= 3.12</strong></p>
+
+<h4>Practice exercises</h4>
+
+<ol>
+    <li>Calculate 3.25 × 0.2.</li>
+    <li>Calculate 5.36 × 0.4.</li>
+    <li>Calculate 7.25 × 0.6.</li>
+    <li>Calculate 8.42 × 0.3.</li>
+</ol>
+<h3>8. Multiplication and Division of Decimals Using Whole-Number Facts</h3>
+
+<p>We can use our knowledge of whole-number multiplication and division to calculate decimal numbers.</p>
+
+<h4>Worked example 1: Multiplication</h4>
+
+<p>Calculate: 0.05 × 7</p>
+
+<p>First, calculate using whole numbers:</p>
+
+<p>5 × 7 = 35</p>
+
+<p>Since 0.05 has two decimal places, the answer must be 0.35.</p>
+
+<p><strong>Therefore, 0.05 × 7 = 0.35.</strong></p>
+
+<h4>Worked example 2: Division</h4>
+
+<p>Calculate: 4.2 ÷ 6</p>
+
+<p>First, use the whole-number fact:</p>
+
+<p>42 ÷ 6 = 7</p>
+
+<p>Since 4.2 is ten times smaller than 42, the answer is 0.7.</p>
+
+<p><strong>Therefore, 4.2 ÷ 6 = 0.7.</strong></p>
+
+<h4>Worked example 3: Multiplication</h4>
+
+<p>Calculate: 0.8 × 9</p>
+
+<p>Using whole numbers:</p>
+
+<p>8 × 9 = 72</p>
+
+<p>Therefore:</p>
+
+<p><strong>0.8 × 9 = 7.2.</strong></p>
+
+<h4>Practice exercises</h4>
+
+<ol>
+    <li>Calculate 0.04 × 6.</li>
+    <li>Calculate 0.07 × 8.</li>
+    <li>Calculate 3.6 ÷ 4.</li>
+    <li>Calculate 5.6 ÷ 8.</li>
+    <li>Calculate 0.9 × 7.</li>
+    <li>Calculate 8.4 ÷ 7.</li>
+</ol>
+<h4>Practice exercises</h4>
+<p>Answer in your exercise book. Show your working where it helps.</p>
+<ol>
+    <li>List all the factors of 16.</li>
+    <li>List all the factors of 27.</li>
+    <li>Write the first six positive multiples of 7.</li>
+    <li>Find all the common factors of 12 and 20.</li>
+    <li>Write the first three positive common multiples of 4 and 10.</li>
+    <li>Is 8 a factor of 48? Explain how you know.</li>
+</ol>
+
+<h4>Check your understanding</h4>
+<form id="wholeNumbersQuiz">
+    <p><strong>1. Which number is a factor of 28?</strong></p>
+    <label><input type="radio" name="wn1" value="a"> 5</label><br>
+    <label><input type="radio" name="wn1" value="b"> 7</label><br>
+    <label><input type="radio" name="wn1" value="c"> 9</label>
+
+    <p><strong>2. Which list shows all the factors of 12?</strong></p>
+    <label><input type="radio" name="wn2" value="a"> 1, 2, 3, 4, 6, 12</label><br>
+    <label><input type="radio" name="wn2" value="b"> 1, 2, 3, 4, 6, 12, 24</label><br>
+    <label><input type="radio" name="wn2" value="c"> 2, 3, 4, 6</label>
+
+    <p><strong>3. Which number is a multiple of 9?</strong></p>
+    <label><input type="radio" name="wn3" value="a"> 55</label><br>
+    <label><input type="radio" name="wn3" value="b"> 65</label><br>
+    <label><input type="radio" name="wn3" value="c"> 63</label>
+
+    <p><strong>4. What are the common factors of 18 and 30?</strong></p>
+    <label><input type="radio" name="wn4" value="a"> 1, 2, 3, 6</label><br>
+    <label><input type="radio" name="wn4" value="b"> 1, 3, 6, 9</label><br>
+    <label><input type="radio" name="wn4" value="c"> 2, 6, 10</label>
+
+    <p><strong>5. Which is a common multiple of 4 and 6?</strong></p>
+    <label><input type="radio" name="wn5" value="a"> 18</label><br>
+    <label><input type="radio" name="wn5" value="b"> 20</label><br>
+    <label><input type="radio" name="wn5" value="c"> 24</label>
+
+    <br>
+    <button type="submit">Submit Quiz</button>
+</form>
+<div id="wholeNumbersResult" style="margin-top:15px;"></div>
+
+<script>
+document.getElementById("wholeNumbersQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const answers = ["b", "a", "c", "a", "c"];
+    const explanations = [
+        "28 ÷ 7 = 4, so 7 is a factor of 28.",
+        "These are all the positive whole numbers that divide 12 exactly.",
+        "63 = 9 × 7, so 63 is a multiple of 9.",
+        "Each of 1, 2, 3 and 6 divides both 18 and 30 exactly.",
+        "24 is a multiple of both 4 and 6: 4 × 6 = 24 and 6 × 4 = 24."
+    ];
+
+    let score = 0;
+    let feedback = "";
+
+    answers.forEach(function(answer, index) {
+        const selected = document.querySelector(
+            'input[name="wn' + (index + 1) + '"]:checked'
+        );
+
+        feedback += "<p><strong>Question " + (index + 1) + ":</strong> ";
+
+        if (selected && selected.value === answer) {
+            score++;
+            feedback += "<span style='color:green'>Correct!</span><br>";
+        } else if (!selected) {
+            feedback += "<span style='color:orange'>Not answered.</span><br>";
+        } else {
+            feedback += "<span style='color:red'>Incorrect.</span><br>";
+        }
+
+        feedback += explanations[index] + "</p><hr>";
+    });
+
+    feedback = "<h4>Your score: " + score + " / 5</h4>" + feedback;
+    document.getElementById("wholeNumbersResult").innerHTML = feedback;
+});
+</script>
+
+</div>
+
+<div id="directedNumbers" class="lesson-panel">
+
+    <h2>Lesson 3: Directed Numbers</h2>
+
+    <h3>Learning Objectives</h3>
+
+    <p>By the end of this lesson, learners should be able to:</p>
+
+    <ul>
+        <li>Understand and use positive and negative numbers.</li>
+        <li>Represent and locate integers on a number line.</li>
+        <li>Order integers by magnitude and on a number line.</li>
+        <li>Use negative numbers in practical situations.</li>
+        <li>Apply the four basic operations to positive and negative integers.</li>
+        <li>Apply the correct order of operations.</li>
+    </ul>
+
+<h3>1. Understanding Directed Numbers</h3>
+
+<p>Directed numbers are numbers that have a positive (+) or negative (-) sign.</p>
+
+<ul>
+    <li><strong>Positive numbers:</strong> Numbers greater than zero, e.g. +2, +5 and +10.</li>
+    <li><strong>Negative numbers:</strong> Numbers less than zero, e.g. -3, -7 and -12.</li>
+    <li><strong>Zero:</strong> Zero is neither positive nor negative.</li>
+</ul>
+
+<h4>Examples</h4>
+
+<p>+8 represents eight units above zero.</p>
+<p>-8 represents eight units below zero.</p>
+<p>0 represents neither a positive nor a negative value.</p>
+<h3>2. Representing Integers on a Number Line</h3>
+
+<p>A number line is a straight line used to represent and locate integers.</p>
+
+<ul>
+    <li>Positive integers are found to the right of zero.</li>
+    <li>Negative integers are found to the left of zero.</li>
+    <li>Zero is the reference point.</li>
+    <li>Numbers increase as we move to the right.</li>
+    <li>Numbers decrease as we move to the left.</li>
+</ul>
+
+<h4>Example</h4>
+
+<p>Locate the following integers on a number line: -4, -2, 0, +2 and +4.</p>
+<div style="overflow-x:auto; margin:20px 0;">
+
+<svg viewBox="0 0 600 120" width="100%" role="img" aria-label="Number line from negative four to positive four">
+
+    <line x1="50" y1="55" x2="550" y2="55"
+          stroke="black" stroke-width="2"/>
+
+    <polygon points="550,55 540,49 540,61" fill="black"/>
+
+    <g stroke="black" stroke-width="2">
+        <line x1="75" y1="45" x2="75" y2="65"/>
+        <line x1="137.5" y1="45" x2="137.5" y2="65"/>
+        <line x1="200" y1="45" x2="200" y2="65"/>
+        <line x1="262.5" y1="45" x2="262.5" y2="65"/>
+        <line x1="325" y1="40" x2="325" y2="70"/>
+        <line x1="387.5" y1="45" x2="387.5" y2="65"/>
+        <line x1="450" y1="45" x2="450" y2="65"/>
+        <line x1="512.5" y1="45" x2="512.5" y2="65"/>
+    </g>
+
+    <g font-size="16" text-anchor="middle" fill="black">
+        <text x="75" y="90">-4</text>
+        <text x="137.5" y="90">-3</text>
+        <text x="200" y="90">-2</text>
+        <text x="262.5" y="90">-1</text>
+        <text x="325" y="90">0</text>
+        <text x="387.5" y="90">+1</text>
+        <text x="450" y="90">+2</text>
+        <text x="512.5" y="90">+3</text>
+    </g>
+</svg>
+
+</div>
+<h3>3. Ordering Integers by Magnitude</h3>
+
+<p>Ordering integers means arranging them from smallest to largest or from largest to smallest.</p>
+
+<p><strong>Remember:</strong> The further right a number is on the number line, the greater its value.</p>
+
+<h4>Example 1: Arrange in ascending order</h4>
+
+<p>Arrange the following integers from smallest to largest:</p>
+
+<p>+4, -3, 0, -6, +2</p>
+
+<p><strong>Solution:</strong></p>
+
+<p>-6, -3, 0, +2, +4</p>
+
+<h4>Example 2: Arrange in descending order</h4>
+
+<p>Arrange the following integers from largest to smallest:</p>
+
+<p>-2, +5, -7, +1, 0</p>
+
+<p><strong>Solution:</strong></p>
+
+<p>+5, +1, 0, -2, -7</p>
+
+<h4>Important points</h4>
+
+<ul>
+    <li>Ascending order means smallest to largest.</li>
+    <li>Descending order means largest to smallest.</li>
+    <li>Among negative integers, the number closer to zero is greater.</li>
+</ul>
+<h3>4. Practical Applications of Directed Numbers</h3>
+
+<p>Directed numbers are used in everyday life to represent values above and below a reference point.</p>
+
+<h4>A. Temperature</h4>
+
+<p>Temperatures above 0°C are positive, while temperatures below 0°C are negative.</p>
+
+<p><strong>Example:</strong> The temperature in a town is -5°C. This means it is 5°C below freezing point.</p>
+
+<h4>B. Height Above and Below Sea Level</h4>
+
+<p>Heights above sea level are represented by positive numbers, while depths below sea level are represented by negative numbers.</p>
+
+<p><strong>Example 1:</strong> A mountain is 250 m above sea level = +250 m.</p>
+
+<p><strong>Example 2:</strong> A submarine is 80 m below sea level = -80 m.</p>
+
+<h4>C. Money</h4>
+
+<p>Positive numbers can represent money received, while negative numbers can represent money owed.</p>
+
+<p><strong>Example:</strong> If a person has N$100 but owes N$150, the balance is:</p>
+
+<p>N$100 - N$150 = -N$50</p>
+
+<p>The negative balance means the person owes N$50.</p>
+<h3>5. Four Basic Operations with Directed Numbers</h3>
+
+<h4>A. Addition of Directed Numbers</h4>
+
+<p>When adding directed numbers, consider the signs of the numbers.</p>
+
+<p><strong>Rule 1: Same signs</strong></p>
+
+<p>Add the numbers and keep their common sign.</p>
+
+<p>Examples:</p>
+<ul>
+    <li>(+4) + (+3) = +7</li>
+    <li>(-5) + (-2) = -7</li>
+</ul>
+
+<p><strong>Rule 2: Different signs</strong></p>
+
+<p>Subtract the smaller absolute value from the larger absolute value and keep the sign of the number with the larger absolute value.</p>
+
+<p>Examples:</p>
+<ul>
+    <li>(+8) + (-3) = +5</li>
+    <li>(-9) + (+4) = -5</li>
+</ul>
+
+<h4>Practice Examples</h4>
+
+<ol>
+    <li>(+6) + (+2) = ______</li>
+    <li>(-7) + (-3) = ______</li>
+    <li>(+10) + (-6) = ______</li>
+    <li>(-12) + (+5) = ______</li>
+</ol>
+<h4>B. Subtraction of Directed Numbers</h4>
+
+<p>When subtracting directed numbers, change the subtraction sign into addition and change the sign of the second number.</p>
+
+<p><strong>Rule:</strong> Keep the first number, change subtraction to addition, and change the sign of the second number.</p>
+
+<h4>Worked Examples</h4>
+
+<ul>
+    <li>(+8) - (+3) = (+8) + (-3) = +5</li>
+    <li>(+5) - (-4) = (+5) + (+4) = +9</li>
+    <li>(-6) - (+2) = (-6) + (-2) = -8</li>
+    <li>(-9) - (-3) = (-9) + (+3) = -6</li>
+</ul>
+
+<h4>Practice Examples</h4>
+
+<ol>
+    <li>(+7) - (+2) = ______</li>
+    <li>(+4) - (-5) = ______</li>
+    <li>(-8) - (+3) = ______</li>
+    <li>(-10) - (-6) = ______</li>
+</ol>
+<h4>C. Multiplication of Directed Numbers</h4>
+
+<p>When multiplying directed numbers, use the following sign rules:</p>
+
+<ul>
+    <li>Positive × Positive = Positive</li>
+    <li>Negative × Negative = Positive</li>
+    <li>Positive × Negative = Negative</li>
+    <li>Negative × Positive = Negative</li>
+</ul>
+
+<h4>Worked Examples</h4>
+
+<ul>
+    <li>(+4) × (+3) = +12</li>
+    <li>(-5) × (-2) = +10</li>
+    <li>(+6) × (-3) = -18</li>
+    <li>(-7) × (+2) = -14</li>
+</ul>
+
+<h4>Practice Examples</h4>
+
+<ol>
+    <li>(+5) × (+4) = ______</li>
+    <li>(-6) × (-3) = ______</li>
+    <li>(+8) × (-2) = ______</li>
+    <li>(-9) × (+3) = ______</li>
+</ol>
+<h4>D. Division of Directed Numbers</h4>
+
+<p>When dividing directed numbers, use the following sign rules:</p>
+
+<ul>
+    <li>Positive ÷ Positive = Positive</li>
+    <li>Negative ÷ Negative = Positive</li>
+    <li>Positive ÷ Negative = Negative</li>
+    <li>Negative ÷ Positive = Negative</li>
+</ul>
+
+<h4>Worked Examples</h4>
+
+<ul>
+    <li>(+20) ÷ (+4) = +5</li>
+    <li>(-24) ÷ (-6) = +4</li>
+    <li>(+30) ÷ (-5) = -6</li>
+    <li>(-42) ÷ (+7) = -6</li>
+</ul>
+
+<p><strong>Important:</strong> Division by zero is undefined. A number cannot be divided by zero.</p>
+
+<h4>Practice Examples</h4>
+
+<ol>
+    <li>(+36) ÷ (+6) = ______</li>
+    <li>(-40) ÷ (-8) = ______</li>
+    <li>(+45) ÷ (-9) = ______</li>
+    <li>(-56) ÷ (+7) = ______</li>
+</ol>
+<h3>6. Order of Operations with Directed Numbers</h3>
+
+<p>When a calculation contains more than one operation, follow the correct order to obtain the answer.</p>
+
+<p><strong>Remember BODMAS:</strong></p>
+
+<ol>
+    <li><strong>B</strong> – Brackets</li>
+    <li><strong>O</strong> – Of</li>
+    <li><strong>D</strong> – Division</li>
+    <li><strong>M</strong> – Multiplication</li>
+    <li><strong>A</strong> – Addition</li>
+    <li><strong>S</strong> – Subtraction</li>
+</ol>
+
+<p>Division and multiplication are done from left to right. Addition and subtraction are also done from left to right.</p>
+
+<h4>Worked Examples</h4>
+
+<p><strong>Example 1:</strong></p>
+<p>8 + (-3) × 2</p>
+<p>= 8 + (-6)</p>
+<p>= 2</p>
+
+<p><strong>Example 2:</strong></p>
+<p>[(-4) + 6] × 3</p>
+<p>= 2 × 3</p>
+<p>= 6</p>
+
+<p><strong>Example 3:</strong></p>
+<p>20 ÷ (-5) + 7</p>
+<p>= -4 + 7</p>
+<p>= 3</p>
+
+<h4>Practice Examples</h4>
+
+<ol>
+    <li>6 + (-2) × 3 = ______</li>
+    <li>[(-5) + 8] × 4 = ______</li>
+    <li>24 ÷ (-6) + 9 = ______</li>
+    <li>12 - 8 ÷ 2 = ______</li>
+</ol>
+<h3>7. Practice Exercises</h3>
+
+<p>Answer all the questions. Show your working where necessary.</p>
+
+<h4>Question 1: Understanding Integers (4 marks)</h4>
+<ol>
+    <li>State whether -12 is positive or negative. (1)</li>
+    <li>What is the opposite of +9? (1)</li>
+    <li>Which is greater: -3 or -8? (1)</li>
+    <li>Arrange -2, +4, -5 and 0 in ascending order. (1)</li>
+</ol>
+
+<h4>Question 2: Addition and Subtraction (4 marks)</h4>
+<ol>
+    <li>(-7) + (+4) = ______ (1)</li>
+    <li>(+9) + (-3) = ______ (1)</li>
+    <li>(-6) - (+5) = ______ (1)</li>
+    <li>(+8) - (-4) = ______ (1)</li>
+</ol>
+
+<h4>Question 3: Multiplication and Division (4 marks)</h4>
+<ol>
+    <li>(-5) × (-3) = ______ (1)</li>
+    <li>(+7) × (-4) = ______ (1)</li>
+    <li>(-36) ÷ (+6) = ______ (1)</li>
+    <li>(-48) ÷ (-8) = ______ (1)</li>
+</ol>
+
+<h4>Question 4: Order of Operations (4 marks)</h4>
+<ol>
+    <li>5 + (-2) × 3 = ______ (1)</li>
+    <li>[(-3) + 7] × 2 = ______ (1)</li>
+    <li>18 ÷ (-3) + 10 = ______ (1)</li>
+    <li>15 - 12 ÷ 4 = ______ (1)</li>
+</ol>
+
+<h4>Question 5: Practical Applications (4 marks)</h4>
+<ol>
+    <li>The temperature was -4°C in the morning. It increased by 7°C. What is the new temperature? (2)</li>
+    <li>A submarine is 30 m below sea level. It rises 12 m. What is its new position relative to sea level? (2)</li>
+</ol>
+
+<p><strong>Total: 20 marks</strong></p>
+<h3>8. Directed Numbers Quiz</h3>
+
+<p>Answer all five questions. Each question carries 1 mark.</p>
+
+<form id="directedNumbersQuiz">
+
+    <p><strong>1. Which number is greater: -3 or -8?</strong></p>
+    <input type="text" name="dnq1" placeholder="Enter your answer">
+
+    <p><strong>2. Calculate: (-8) + (+3)</strong></p>
+    <input type="text" name="dnq2" placeholder="Enter your answer">
+
+    <p><strong>3. Calculate: (+6) - (-4)</strong></p>
+    <input type="text" name="dnq3" placeholder="Enter your answer">
+
+    <p><strong>4. Calculate: (-5) × (-3)</strong></p>
+    <input type="text" name="dnq4" placeholder="Enter your answer">
+
+    <p><strong>5. Calculate: 12 + (-2) × 4</strong></p>
+    <input type="text" name="dnq5" placeholder="Enter your answer">
+
+    <br><br>
+    <button type="submit">Submit Quiz</button>
+    <button type="reset" onclick="document.getElementById('directedNumbersResult').innerHTML=''">Try Again</button>
+
+</form>
+
+<div id="directedNumbersResult" style="margin-top:15px; font-weight:bold;"></div>
+
+</div>
+
+    <button id="backButton" class="back-button"
+            onclick="showTopics()" style="display:none;">
+        Back to Topics
+    </button>
+<script>
+document.getElementById("directedNumbersQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const form = this;
+    let score = 0;
+
+    const answers = [
+    ["-3"],
+    ["-5"],
+    ["10", "+10"],
+    ["15", "+15"],
+    ["4", "+4"]
+];
+
+const explanations = [
+    "Correct answer: -3. It is greater than -8.",
+    "Correct answer: -5.",
+    "Correct answer: 10.",
+    "Correct answer: 15.",
+    "Correct answer: 4."
+];
+
+let feedback = "";
+
+for (let i = 0; i < answers.length; i++) {
+    const userAnswer = form.elements["dnq" + (i + 1)].value.trim().replace(/\s/g, "");
+
+    if (answers[i].includes(userAnswer)) {
+        score++;
+        feedback += "<p style='color:green;'>Question " + (i + 1) + ": Correct!</p>";
+    } else {
+        feedback += "<p style='color:red;'>Question " + (i + 1) + ": Wrong. " + explanations[i] + "</p>";
+    }
+}
+
+const result = document.getElementById("directedNumbersResult");
+result.innerHTML = "<h4>Your Score: " + score + " / 5</h4>" + feedback;
+});
+</script>
+</main>
+
+<footer>
+    <p>&copy; 2026 DSK Learning Centre</p>
+</footer>
+
+<script>
+   
+function openTopic(topic) {
+
+    document.getElementById("topicGrid").style.display = "none";
+    document.querySelector(".grade8-intro").style.display = "none";
+
+    document.querySelectorAll(".lesson-panel").forEach(panel => {
+        panel.style.display = "none";
+    });
+
+    const selectedPanel = document.getElementById(topic);
+
+    if (selectedPanel) {
+        selectedPanel.style.display = "block";
+    }
+
+    document.getElementById("backButton").style.display = "inline-block";
+}
+
+function showTopics() {
+
+    document.getElementById("topicGrid").style.display = "grid";
+    document.querySelector(".grade8-intro").style.display = "block";
+
+    document.querySelectorAll(".lesson-panel").forEach(panel => {
+        panel.style.display = "none";
+    });
+
+    document.getElementById("backButton").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

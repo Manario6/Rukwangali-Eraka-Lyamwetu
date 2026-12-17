@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grade 8 Mathematics | DSK Learning Centre</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .grade8-container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .grade8-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .topic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .topic-card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+            text-align: center;
+        }
+
+        .topic-card h3 {
+            color: #174a78;
+        }
+
+        .topic-card button,
+        .back-button {
+            background: #174a78;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .topic-card button:hover,
+        .back-button:hover {
+            background: #2675ad;
+        }
+
+        .lesson-panel {
+            display: none;
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+        }
+
+        .lesson-panel h2 {
+            color: #174a78;
+        }
+
+        .lesson-panel li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>DSK Learning Centre</h1>
+    <p>Grade 8 Mathematics</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="mathematics.html">Mathematics</a>
+</nav>
+
+<main class="grade8-container">
+
+    <div class="grade8-intro">
+        <h2>Welcome to Grade 8 Mathematics</h2>
+        <p>
+            Explore the eight learning areas.
+            Select a topic to begin learning.
+        </p>
+    </div>
+
+    <div id="topicGrid" class="topic-grid">
+
+        <div class="topic-card">
+            <h3>1. Numbers</h3>
+            <p>Number operations, fractions, decimals and indices.</p>
+            <button onclick="openTopic('numbers')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>2. Algebra</h3>
+            <p>Expressions, substitution and equations.</p>
+            <button onclick="openTopic('algebra')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>3. Money and Finance</h3>
+            <p>Budgets, profit, loss, discounts and interest.</p>
+            <button onclick="openTopic('finance')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>4. Measures</h3>
+            <p>Length, mass, capacity, time and conversions.</p>
+            <button onclick="openTopic('measures')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>5. Mensuration</h3>
+            <p>Perimeter, area and volume.</p>
+            <button onclick="openTopic('mensuration')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>6. Geometry</h3>
+            <p>Angles, lines, triangles and quadrilaterals.</p>
+            <button onclick="openTopic('geometry')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>7. Graphs and Functions</h3>
+            <p>Coordinates, tables and graphs.</p>
+            <button onclick="openTopic('graphs')">Explore Topic</button>
+        </div>
+
+        <div class="topic-card">
+            <h3>8. Statistics and Probability</h3>
+            <p>Data, averages, charts and probability.</p>
+            <button onclick="openTopic('statistics')">Explore Topic</button>
+        </div>
+
+    </div>
+
+    <!-- LESSON PANELS -->
+
+    <
+<h2>Topic 1: Numbers</h2>
+<h3>Lesson 1: Calculator Skills</h3>
+
+<h3>Learning objectives</h3>
+<p>By the end of this lesson, learners should be able to:</p>
+<ul>
+    <li>Identify the main keys on a calculator.</li>
+    <li>Perform addition, subtraction, multiplication and division.</li>
+    <li>Use brackets when calculating expressions.</li>
+    <li>Follow the correct order of operations.</li>
+</ul>
+
+<h3>1. Getting to know your calculator</h3>
+<p>A calculator is a mathematical tool used to perform calculations quickly and accurately.</p>
+
+<ul>
+    <li><strong>+</strong> Addition</li>
+    <li><strong>−</strong> Subtraction</li>
+    <li><strong>×</strong> Multiplication</li>
+    <li><strong>÷</strong> Division</li>
+    <li><strong>=</strong> Displays the answer</li>
+    <li><strong>AC</strong> Clears the calculation</li>
+</ul>
+
+<h3>2. Worked examples</h3>
+
+<p><strong>Example 1: Addition</strong></p>
+<p>Calculate: 245 + 378</p>
+<p>Press: 245 + 378 =</p>
+<p><strong>Answer: 623</strong></p>
+
+<p><strong>Example 2: Multiplication</strong></p>
+<p>Calculate: 36 × 14</p>
+<p>Press: 36 × 14 =</p>
+<p><strong>Answer: 504</strong></p>
+
+<p><strong>Example 3: Division</strong></p>
+<p>Calculate: 864 ÷ 12</p>
+<p>Press: 864 ÷ 12 =</p>
+<p><strong>Answer: 72</strong></p>
+
+<h3>3. Order of operations</h3>
+<p>When a calculation contains different operations, follow this order:</p>
+<ol>
+    <li>Brackets</li>
+    <li>Powers and roots</li>
+    <li>Multiplication and division, from left to right</li>
+    <li>Addition and subtraction, from left to right</li>
+</ol>
+
+<p><strong>Worked example:</strong></p>
+<p>Calculate: 8 + 4 × 3</p>
+<p>First multiply: 4 × 3 = 12</p>
+<p>Then add: 8 + 12 = 20</p>
+<p><strong>Answer: 20</strong></p>
+
+<h3>4. Practice exercises</h3>
+<p>Use your calculator to find the answers.</p>
+
+<ol>
+    <li>456 + 789</li>
+    <li>950 − 475</li>
+    <li>28 × 16</li>
+    <li>936 ÷ 12</li>
+    <li>15 + 6 × 4</li>
+    <li>(15 + 6) × 4</li>
+</ol>
+
+<h3>5. Check your answers</h3>
+<details>
+    <summary>Click here to see the answers</summary>
+    <ol>
+        <li>1 245</li>
+        <li>475</li>
+        <li>448</li>
+        <li>78</li>
+        <li>39</li>
+        <li>84</li>
+    </ol>
+</details>
+
+<p><strong>Remember:</strong> Always check that you have entered the numbers and operations correctly before accepting your calculator's answer.</p>
+>
+<hr>
+<h3>6. Test your understanding</h3>
+<p>Choose the correct answer for each question, then click Submit Quiz.</p>
+
+<form id="calculatorQuiz">
+
+    <p><strong>1. What is 125 + 275?</strong></p>
+    <label><input type="radio" name="q1" value="a"> 300</label><br>
+    <label><input type="radio" name="q1" value="b"> 400</label><br>
+    <label><input type="radio" name="q1" value="c"> 500</label>
+
+    <p><strong>2. What is 24 × 5?</strong></p>
+    <label><input type="radio" name="q2" value="a"> 100</label><br>
+    <label><input type="radio" name="q2" value="b"> 110</label><br>
+    <label><input type="radio" name="q2" value="c"> 120</label>
+
+    <p><strong>3. Calculate 144 ÷ 12.</strong></p>
+    <label><input type="radio" name="q3" value="a"> 12</label><br>
+    <label><input type="radio" name="q3" value="b"> 14</label><br>
+    <label><input type="radio" name="q3" value="c"> 16</label>
+
+    <p><strong>4. Calculate 10 + 5 × 2.</strong></p>
+    <label><input type="radio" name="q4" value="a"> 30</label><br>
+    <label><input type="radio" name="q4" value="b"> 20</label><br>
+    <label><input type="radio" name="q4" value="c"> 25</label>
+
+    <p><strong>5. Calculate (10 + 5) × 2.</strong></p>
+    <label><input type="radio" name="q5" value="a"> 20</label><br>
+    <label><input type="radio" name="q5" value="b"> 30</label><br>
+    <label><input type="radio" name="q5" value="c"> 25</label>
+
+    <br>
+    <button type="submit">Submit Quiz</button>
+    <button type="reset" onclick="document.getElementById('quizResult').innerHTML=''">Try Again</button>
+</form>
+
+<div id="quizResult" style="margin-top:15px; font-weight:bold;"></div>
+
+<script>
+document.getElementById("calculatorQuiz").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const answers = {
+        q1: "b",
+        q2: "c",
+        q3: "a",
+        q4: "b",
+        q5: "b"
+    };
+
+    let score = 0;
+    let total = 5;
+
+    for (let question in answers) {
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected && selected.value === answers[question]) {
+            score++;
+        }
+    }
+
+    let message = "Your score: " + score + " / " + total + "<br>";
+
+    if (score === 5) {
+        message += "Excellent! You got everything correct!";
+    } else if (score >= 3) {
+        message += "Good effort! Review the questions you missed.";
+    } else {
+        message += "Keep practising. Read the lesson again and try once more.";
+    }
+
+    document.getElementById("quizResult").innerHTML = message;
+});
+</script>
+
+        <h2>Numbers</h2>
+        <p>Welcome to the Numbers learning area.</p>
+        <h3>Learning objectives</h3>
+        <ul>
+            <li>Understand different types of numbers.</li>
+            <li>Perform operations with integers.</li>
+            <li>Work with fractions and decimals.</li>
+            <li>Apply the laws of indices.</li>
+        </ul>
+    </div>
+
+    <div id="algebra" class="lesson-panel">
+        <h2>Algebra</h2>
+        <p>Explore the use of letters and symbols in mathematics.</p>
+        <ul>
+            <li>Algebraic expressions.</li>
+            <li>Substitution.</li>
+            <li>Simplifying expressions.</li>
+            <li>Solving equations.</li>
+        </ul>
+    </div>
+
+    <div id="finance" class="lesson-panel">
+        <h2>Money and Finance</h2>
+        <ul>
+            <li>Personal and household budgets.</li>
+            <li>Profit and loss.</li>
+            <li>Discounts.</li>
+            <li>Simple interest.</li>
+        </ul>
+    </div>
+
+    <div id="measures" class="lesson-panel">
+        <h2>Measures</h2>
+        <ul>
+            <li>Units of length.</li>
+            <li>Mass and capacity.</li>
+            <li>Time and duration.</li>
+            <li>Converting units of measurement.</li>
+        </ul>
+    </div>
+
+    <div id="mensuration" class="lesson-panel">
+        <h2>Mensuration</h2>
+        <ul>
+            <li>Perimeter of shapes.</li>
+            <li>Area of plane shapes.</li>
+            <li>Surface area.</li>
+            <li>Volume of solids.</li>
+        </ul>
+    </div>
+
+    <div id="geometry" class="lesson-panel">
+        <h2>Geometry</h2>
+        <ul>
+            <li>Lines and angles.</li>
+            <li>Properties of triangles.</li>
+            <li>Quadrilaterals.</li>
+            <li>Geometrical relationships.</li>
+        </ul>
+    </div>
+
+    <div id="graphs" class="lesson-panel">
+        <h2>Graphs and Functions</h2>
+        <ul>
+            <li>Coordinates.</li>
+            <li>Tables of values.</li>
+            <li>Drawing graphs.</li>
+            <li>Understanding relationships and functions.</li>
+        </ul>
+    </div>
+
+    <div id="statistics" class="lesson-panel">
+        <h2>Statistics and Probability</h2>
+        <ul>
+            <li>Collecting and organising data.</li>
+            <li>Mean, median and mode.</li>
+            <li>Tables and charts.</li>
+            <li>Basic probability.</li>
+        </ul>
+    </div>
+
+    <button id="backButton" class="back-button"
+            onclick="showTopics()" style="display:none;">
+        Back to Topics
+    </button>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 DSK Learning Centre</p>
+</footer>
+
+<script>
+    function openTopic(topic) {
+
+        document.getElementById("topicGrid").style.display = "none";
+
+        document.querySelectorAll(".lesson-panel").forEach(panel => {
+            panel.style.display = "none";
+        });
+
+        document.getElementById(topic).style.display = "block";
+
+        document.getElementById("backButton").style.display = "inline-block";
+    }
+
+    function showTopics() {
+
+        document.getElementById("topicGrid").style.display = "grid";
+
+        document.querySelectorAll(".lesson-panel").forEach(panel => {
+            panel.style.display = "none";
+        });
+
+        document.getElementById("backButton").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
